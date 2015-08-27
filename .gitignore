@@ -8,3 +8,5 @@ examples/**/where-is-the-arduino-code.txt
 experiments/**/libs
 /resources/libs/evothings/out
 evothings.json
+config.bat
+node_modules
